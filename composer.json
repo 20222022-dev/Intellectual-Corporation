@@ -1,0 +1,10 @@
+{
+    "name": "incorp/site-vitrine",
+    "description": "Site vitrine INCORP - dépendances PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^6.9",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

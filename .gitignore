@@ -1,0 +1,5 @@
+/vendor/
+.env
+*.log
+composer.phar
+.DS_Thumbs.db
